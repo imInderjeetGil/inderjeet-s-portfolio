@@ -6,7 +6,7 @@
 <title>Inderjeet Singh | Full-Stack & Backend Software Engineer</title>
 <meta name="description" content="Inderjeet Singh is a software engineer building reliable backends, cloud deployments, AI tools and clean web apps with Python, FastAPI, React and AWS.">
 <meta property="og:title" content="Inderjeet Singh | Software Engineer">
-<meta property="og:description" content="Backend, cloud and full-stack projects: WearIt, MyRag AI, FileForge, MediVault.">
+<meta property="og:description" content="Backend, cloud and full-stack projects: Hornet3D, WearIt, MyRag AI, FileForge, MediVault.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#1456d6">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,26 +58,10 @@ h1{font-size:clamp(2.2rem,5vw,3.5rem);margin-bottom:10px}
 .ic svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 /* about */
-.about{display:grid;grid-template-columns:1fr 1fr;gap:56px}
-.about p+p{margin-top:16px}
-.facts{display:grid;gap:0;border:1px solid var(--line);border-radius:var(--r);background:#fff;align-self:start}
-.facts div{display:flex;justify-content:space-between;gap:16px;padding:16px 20px}
-.facts div+div{border-top:1px solid var(--line)}
-.facts b{color:var(--ink);font-weight:600;text-align:right}
 
 /* projects */
-.proj{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
-.row{display:grid;grid-template-columns:1.1fr 1.5fr;gap:32px;padding:28px 32px;align-items:start}
-.row+.row{border-top:1px solid var(--line)}
-.row.feat{background:linear-gradient(90deg,var(--sky),#fff 60%)}
-.tag{display:inline-block;font-size:.85rem;font-weight:600;color:var(--blue);background:var(--sky);padding:3px 10px;border-radius:99px;margin-bottom:10px}
-.row h3{font-size:1.3rem;margin-bottom:4px}
-.row .sub{font-size:.98rem}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
-.chips span{font-size:.88rem;font-weight:500;padding:3px 11px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink)}
-.links{display:flex;gap:18px;font-weight:600;color:var(--blue)}
-.links a:hover{text-decoration:underline;text-underline-offset:4px}
 .more{margin-top:28px}
+
 
 /* skills */
 .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
@@ -108,6 +92,86 @@ footer{padding:26px 0;text-align:center;font-size:.93rem;border-top:1px solid va
 nav ul.open{display:flex}nav li a{display:block;padding:12px 0}.nav>.btn{display:none}
 section{padding:64px 0}}
 @media(max-width:520px){.skills{grid-template-columns:1fr}}
+
+/* ===== Polish: spacing, rhythm, depth ===== */
+:root{--sh:0 1px 2px rgba(11,31,58,.04),0 14px 34px -18px rgba(20,86,214,.28)}
+body{line-height:1.7}
+.wrap{max-width:1120px;padding:0 clamp(20px,4vw,40px)}
+section{padding:clamp(72px,9vw,112px) 0}
+h2{font-size:clamp(1.8rem,3.2vw,2.4rem);margin-bottom:14px}
+.lead{margin-bottom:56px;font-size:1.08rem}
+nav ul{gap:36px}
+.btn{padding:13px 26px;border-radius:10px}
+.btn.pri{box-shadow:0 10px 22px -12px rgba(20,86,214,.75)}
+.hero{padding:clamp(64px,8vw,104px) 0 clamp(72px,9vw,112px)}
+.hero .wrap{gap:72px}
+.status{margin-bottom:28px}
+h1{margin-bottom:14px;line-height:1.1}
+.role{margin-bottom:24px}
+.hero p.sum{margin-bottom:36px;line-height:1.75}
+.card{padding:36px 32px;box-shadow:var(--sh)}
+.photo{width:128px;height:128px;margin-bottom:22px;box-shadow:0 0 0 1px var(--line)}
+.photo img{object-position:center 20%}
+.card small{margin-bottom:22px}
+.contacts{padding-top:18px;gap:6px}
+.contacts a{padding:10px 8px;overflow-wrap:anywhere;word-break:normal;font-size:.98rem}
+.skills{gap:24px}
+.skill{padding:28px;box-shadow:var(--sh)}
+.skill h3{margin-bottom:16px}
+.skill ul{gap:10px}
+.contact .wrap{gap:72px}
+.contact .contacts{gap:14px}
+.contact .contacts a{padding:16px 18px;border-radius:12px}
+.contact .wrap>div p{max-width:44ch}
+footer{padding:32px 0}
+@media(max-width:900px){.row{grid-template-columns:1fr;gap:24px;padding:24px}.hero .wrap,.about,.contact .wrap{gap:44px}.lead{margin-bottom:40px}.card{padding:28px 24px}}
+
+/* ===== About + project cards ===== */
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:20px 72px;align-items:start}
+.ab h2{grid-column:1/-1;margin-bottom:8px}
+.big{font-size:1.3rem;line-height:1.6;color:var(--ink)}
+.what{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+.wcard{padding:28px;border:1px solid var(--line);border-radius:14px;background:var(--ice)}
+.wcard .ic{width:44px;height:44px;border-radius:10px;background:var(--blue);color:#fff;margin-bottom:18px}
+.wcard .ic svg{width:22px;height:22px}
+.wcard h3{font-size:1.1rem;margin-bottom:8px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;border-block:1px solid var(--line)}
+.nums div{padding:30px 12px;text-align:center;font-weight:500}
+.nums div+div{border-left:1px solid var(--line)}
+.nums b{display:block;font:700 2.5rem Sora,sans-serif;color:var(--blue);line-height:1.1;margin-bottom:4px}
+#projFeat{display:grid;gap:24px}
+#projMini{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.more-h{font-size:1.3rem;margin:64px 0 24px}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh);padding:32px;display:flex;flex-direction:column;gap:18px;transition:transform .25s,box-shadow .25s}
+.pcard:hover{transform:translateY(-3px);box-shadow:0 22px 44px -20px rgba(20,86,214,.4)}
+.pcard.feat{display:grid;grid-template-columns:1fr;gap:0}
+.pcard.feat.has{grid-template-columns:1fr 1.05fr;align-items:center;gap:44px}
+.pt{display:flex;flex-direction:column;gap:18px}
+.ph{display:flex;justify-content:space-between;align-items:flex-start;gap:12px 24px;flex-wrap:wrap}
+.tag{display:inline-block;font-size:.85rem;font-weight:600;color:var(--blue);background:var(--sky);padding:4px 12px;border-radius:99px;margin-bottom:14px}
+.pcard h3{font-size:1.4rem;margin-bottom:4px}
+.pcard p{line-height:1.7}
+.pt>p{max-width:62ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:.88rem;font-weight:500;padding:4px 12px;border:1px solid var(--line);border-radius:6px;background:var(--ice);color:var(--ink)}
+.links{display:flex;gap:22px;font-weight:600;color:var(--blue);white-space:nowrap;padding-top:2px}
+.links a:after{content:" \2192"}
+.links a:hover{text-decoration:underline;text-underline-offset:4px}
+.pcard:not(.feat) .links{margin-top:auto}
+.shot .bar{display:flex;gap:5px;padding:9px 12px;border-bottom:1px solid var(--line)}
+.shot .bar i{width:7px;height:7px;border-radius:50%;background:#a9bad5}
+.shot{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 10px 24px -16px rgba(11,31,58,.35)}
+.shot .bar span{margin-left:8px;font-size:.75rem;color:var(--text)}
+.sbody{position:relative;aspect-ratio:16/9;display:grid;place-items:center;background:linear-gradient(135deg,var(--ice),var(--sky))}
+.sempty{display:grid;gap:4px;justify-items:center;text-align:center;padding:12px}
+.sempty svg{width:34px;height:34px;fill:none;stroke:var(--blue);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:4px}
+.sempty b{font:600 1rem Sora,sans-serif;color:var(--ink)}
+.sempty small{font-size:.85rem}
+.sbody img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;background:#fff}
+.pcard.feat.has:nth-child(even){grid-template-columns:1.05fr 1fr}
+.pcard.feat.has:nth-child(even) .shot{order:-1}
+@media(max-width:900px){.ab,.what{grid-template-columns:1fr}.ab{gap:16px}.what{margin-top:40px}.pcard.feat.has,.pcard.feat.has:nth-child(even){grid-template-columns:1fr;gap:24px}.pcard.feat.has:nth-child(even) .shot{order:0}.more-h{margin-top:48px}#projMini{grid-template-columns:1fr}.pcard{padding:24px}}
+@media(max-width:520px){.nums b{font-size:1.9rem}.links{white-space:normal;flex-wrap:wrap}}
 </style>
 </head>
 <body>
@@ -137,24 +201,22 @@ section{padding:64px 0}}
   </aside>
 </div></section>
 
-<section id="about" class="rv"><div class="wrap about">
-  <div>
+<section id="about" class="rv"><div class="wrap">
+  <div class="ab">
     <h2>About me</h2>
-    <p>I enjoy the parts of software that users never see: well-designed APIs, reliable databases and deployments that keep working. I like to take a product from the first commit to a live server.</p>
-    <p>I have designed, developed and deployed commercial e-commerce platforms, including Hornet3D, a live client project for a 3D printing business. My work also includes AI-powered document retrieval systems, cloud infrastructure, secure payment integrations and native desktop automation. I am currently exploring embedded systems and hardware integrations.</p>
+    <p class="big">I enjoy the parts of software that users never see: well-designed APIs, reliable databases and deployments that keep working. I like to take a product from the first commit to a live server.</p>
+    <p>I have designed, developed and deployed Hornet3D, a commercial e-commerce platform for a 3D printing business. I have also shipped a full-stack commerce platform with Razorpay payments on AWS, a private document assistant using retrieval-augmented generation, and a Rust-powered desktop app. I am currently exploring embedded systems and hardware integrations.</p>
   </div>
-  <div class="facts">
-    <div><span>Primary focus</span><b>Backend and cloud</b></div>
-    <div><span>Also work with</span><b>React, AI systems</b></div>
-    <div><span>Deployment</span><b>AWS, Docker, Nginx</b></div>
-    <div><span>Approach</span><b>Build, ship, improve</b></div>
-  </div>
+  <div class="what" id="what"></div>
+  <div class="nums" id="nums"></div>
 </div></section>
 
 <section id="projects" class="alt rv"><div class="wrap">
   <h2>Selected projects</h2>
-  <p class="lead">Real products with source code you can read. Each links to its repository, and live sites are linked where available.</p>
-  <div class="proj" id="projList"></div>
+  <p class="lead">Commercial client work and personal engineering projects. Source code and live websites are linked where available.</p>
+  <div id="projFeat"></div>
+  <h3 class="more-h">More projects</h3>
+  <div id="projMini"></div>
   <p class="more"><a class="btn sec" id="gh2" href="#">See all repositories on GitHub</a></p>
 </div></section>
 
@@ -187,19 +249,11 @@ const ME = {
 /* ====================== */
 const G = ME.github + "/";
 const projects = [
-  {
-  t: "Hornet3D",
-  tag: "Client Project · Live",
-  sub: "3D printing e-commerce platform",
-  d: "Designed, developed and deployed a commercial e-commerce platform for a 3D printing business, featuring material-based product variants, Razorpay payments, order tracking, bulk product management and print fulfillment workflows.",
-  s: ["Next.js", "FastAPI", "PostgreSQL", "Redis", "Docker", "Razorpay", "AWS"],
-  l: "https://hornet3d.com",
-  f: 1
-},
- {t:"WearIt",tag:"Full stack · Live",sub:"Fashion commerce platform",d:"End-to-end store with JWT authentication, product discovery, cart and order flows, Razorpay payments, AI features and AWS deployment.",s:["React","FastAPI","PostgreSQL","AWS","Docker"],r:"WearIt",l:"https://wearit.inderforge.app",f:1},
- {t:"MyRag AI",tag:"AI · Live",sub:"Chat with your documents",d:"Private document assistant using retrieval-augmented generation, ChromaDB vector search, locally hosted Ollama models and streaming answers.",s:["FastAPI","Ollama","ChromaDB","React","MongoDB"],r:"MyRag-AI",l:"https://rag.inderforge.app",f:1},
- {t:"FileForge",tag:"Desktop · Open source",sub:"Windows file organizer",d:"Native app with event-driven folder monitoring, custom sorting rules, quick undo and a Rust-powered filesystem engine.",s:["Tauri 2","Rust","React","Tailwind"],r:"FileForge-Ultimate-File-Sorter"},
- {t:"MediVault",tag:"AI · Prototype",sub:"ICU risk monitoring dashboard",d:"Hackathon prototype combining live vital signs, WebSocket updates and XGBoost risk classification. Not a medical device.",s:["React","FastAPI","XGBoost","Directus"],r:"MediVault---ICU-Patient-Deterioration-Prediction-System"},
+ {t:"Hornet3D",tag:"Client project · Live",sub:"3D printing e-commerce platform",d:"Designed, developed and deployed a commercial storefront with material-based product variants, Razorpay payments, order tracking, bulk catalog management and print fulfillment workflows.",s:["Next.js","FastAPI","PostgreSQL","Redis","Docker","Razorpay"],l:"https://hornet3d.com",img:"Project_3.png"},
+ {t:"WearIt",tag:"Full stack · Live",sub:"Fashion commerce platform",d:"End-to-end store with JWT authentication, product discovery, cart and order flows, Razorpay payments, AI features and AWS deployment.",s:["React","FastAPI","PostgreSQL","AWS","Docker"],r:"WearIt",l:"https://wearit.inderforge.app",img:"Project_2.png"},
+ {t:"FileForge",tag:"Desktop · Open source",sub:"Windows file organizer",d:"Native app with event-driven folder monitoring, custom sorting rules, quick undo and a Rust-powered filesystem engine.",s:["Tauri 2","Rust","React","Tailwind"],r:"FileForge-Ultimate-File-Sorter",img:"Project_1.png"},
+ {t:"MediVault",tag:"AI · Prototype",sub:"ICU risk monitoring dashboard",d:"Hackathon prototype combining live vital signs, WebSocket updates and XGBoost risk classification. Not a medical device.",s:["React","FastAPI","XGBoost","Directus"],r:"MediVault---ICU-Patient-Deterioration-Prediction-System",img:"Project_4.png"},
+ {t:"MyRag AI",tag:"AI · Live",sub:"Chat with your documents",d:"Private document assistant using retrieval-augmented generation, ChromaDB vector search, locally hosted Ollama models and streaming answers.",s:["FastAPI","Ollama","ChromaDB","React","MongoDB"],r:"MyRag-AI",l:"https://rag.inderforge.app"},
  {t:"Link Shortener",tag:"Backend",sub:"URL shortening API",d:"Backend-focused project covering API design, redirects and caching patterns.",s:["Python","FastAPI","Redis"],r:"link_shortner"},
  {t:"Kanban Board",tag:"Frontend",sub:"Task management interface",d:"Board-based task manager exploring productivity workflows and intuitive interactions.",s:["JavaScript","Web UI"],r:"KanbanBoard-task-manager-"}
 ];
@@ -226,13 +280,23 @@ const li = ([k,v,h,i],big) => `<li><a href="${h}" ${h.startsWith("http")?'target
 document.getElementById("cardContacts").innerHTML = items.map(x=>li(x,false)).join("");
 document.getElementById("bigContacts").innerHTML = items.map(x=>li(x,true)).join("");
 ["gh1","gh2"].forEach(id=>{const a=document.getElementById(id);a.href=ME.github;a.target="_blank";a.rel="noopener"});
-if(ME.photo){document.getElementById("photo").innerHTML=`<img src="${ME.photo}" alt="Portrait of Inderjeet Singh">`}
-document.getElementById("projList").innerHTML = projects.map(p=>`
- <article class="row${p.f?' feat':''}">
-  <div><span class="tag">${p.tag}</span><h3>${p.t}</h3><p class="sub">${p.sub}</p></div>
-  <div><p>${p.d}</p><div class="chips">${p.s.map(x=>`<span>${x}</span>`).join("")}</div>
-  <div class="links">${p.r ? `<a href="${G+p.r}" target="_blank" rel="noopener">Source code</a>` : ''}${p.l?`<a href="${p.l}" target="_blank" rel="noopener">Live site</a>`:''}</div></div>
- </article>`).join("");
+if(ME.photo){document.getElementById("photo").innerHTML=`<img src="${encodeURI(ME.photo)}" alt="Portrait of Inderjeet Singh">`}
+const chips=p=>`<div class="chips">${p.s.map(x=>`<span>${x}</span>`).join("")}</div>`;
+const lnk=p=>`<div class="links">${p.r?`<a href="${G+p.r}" target="_blank" rel="noopener">Source code</a>`:''}${p.l?`<a href="${p.l}" target="_blank" rel="noopener">Live site</a>`:''}</div>`;
+const IMG=svg('<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m3 16 5-5 4 4 3-3 6 6"/>');
+const shot=p=>p.img?`<div class="shot"><div class="bar"><i></i><i></i><i></i><span>${p.t}</span></div><div class="sbody"><div class="sempty">${IMG}<b>${p.t}</b><small>Screenshot preview</small></div><img src="${p.img}" alt="${p.t} screenshot" onerror="this.remove()"></div></div>`:'';
+const head=p=>`<span class="tag">${p.tag}</span><h3>${p.t}</h3><p class="sub">${p.sub}</p>`;
+const feat=p=>`<article class="pcard feat${p.img?' has':''}"><div class="pt"><div class="ph"><div>${head(p)}</div>${lnk(p)}</div><p>${p.d}</p>${chips(p)}</div>${shot(p)}</article>`;
+const mini=p=>`<article class="pcard"><div>${head(p)}</div><p>${p.d}</p>${chips(p)}${lnk(p)}${shot(p)}</article>`;
+document.getElementById("projFeat").innerHTML = projects.filter(p=>p.img).map(feat).join("");
+document.getElementById("projMini").innerHTML = projects.filter(p=>!p.img).map(mini).join("");
+const live=projects.filter(p=>p.l).length, client=projects.filter(p=>/client/i.test(p.tag)).length;
+document.getElementById("nums").innerHTML=[[projects.length,"Projects built"],[live,"Live websites"],[client,"Client project"+(client>1?"s":"")]].map(([n,l])=>`<div><b>${n}</b>${l}</div>`).join("");
+document.getElementById("what").innerHTML=[
+ [svg('<rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/>'),"Backend and APIs","Secure, well-structured REST APIs with FastAPI, authentication, PostgreSQL and Redis."],
+ [svg('<path d="M7 18a4 4 0 0 1-.5-8 5.5 5.5 0 0 1 10.600 1.500A3.500 3.500 0 0 1 17 18z"/>'),"Cloud and deployment","Dockerised services deployed on AWS behind Nginx, running on Linux servers."],
+ [svg('<path d="m8 8-4 4 4 4M16 8l4 4-4 4M13 5l-2 14"/>'),"Frontend and AI","React and Next.js interfaces, plus AI features like retrieval-augmented document search."]
+].map(([i,t,d])=>`<div class="wcard"><span class="ic">${i}</span><h3>${t}</h3><p>${d}</p></div>`).join("");
 document.getElementById("skillList").innerHTML = Object.entries(skills).map(([k,v])=>`<div class="skill"><h3>${k}</h3><ul>${v.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
 document.getElementById("yr").textContent = new Date().getFullYear();
 const m=document.getElementById("menu"),ul=document.getElementById("links");
