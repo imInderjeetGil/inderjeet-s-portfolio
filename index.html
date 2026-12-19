@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inderjeet Singh | Full-Stack & Backend Software Engineer</title>
+<meta name="description" content="Inderjeet Singh is a software engineer building reliable backends, cloud deployments, AI tools and clean web apps with Python, FastAPI, React and AWS.">
+<meta property="og:title" content="Inderjeet Singh | Software Engineer">
+<meta property="og:description" content="Backend, cloud and full-stack projects: WearIt, MyRag AI, FileForge, MediVault.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1456d6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b1f3a;--text:#43546f;--blue:#1456d6;--blue-d:#0e3fa3;--sky:#eaf2ff;--ice:#f5f8fe;--line:#dbe5f5;--white:#fff;--r:10px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:17px/1.65 "Source Sans 3",system-ui,sans-serif;color:var(--text);background:var(--white);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;color:var(--ink);line-height:1.2;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:84px 0}
+.alt{background:var(--ice);border-block:1px solid var(--line)}
+h2{font-size:clamp(1.7rem,3.2vw,2.3rem);margin-bottom:12px}
+.lead{max-width:60ch;margin-bottom:40px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font:600 1.05rem Sora,sans-serif;color:var(--ink);display:flex;align-items:center;gap:10px}
+.mark{width:34px;height:34px;border-radius:8px;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:.9rem}
+nav ul{display:flex;gap:28px;list-style:none;font-weight:500}
+nav a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:var(--r);font-weight:600;border:1.5px solid var(--blue);transition:background .2s,color .2s}
+.btn.pri{background:var(--blue);color:#fff}.btn.pri:hover{background:var(--blue-d);border-color:var(--blue-d)}
+.btn.sec{color:var(--blue);background:#fff}.btn.sec:hover{background:var(--sky)}
+.menu{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font:600 .95rem inherit;color:var(--ink);cursor:pointer}
+
+/* hero */
+.hero{padding:72px 0 88px;background:linear-gradient(180deg,var(--sky),#fff 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:.95rem;font-weight:500;color:var(--ink);margin-bottom:22px}
+.status i{width:9px;height:9px;border-radius:50%;background:#1fa971;box-shadow:0 0 0 4px #1fa97124}
+h1{font-size:clamp(2.2rem,5vw,3.5rem);margin-bottom:10px}
+.role{font:600 clamp(1.1rem,2vw,1.35rem) Sora,sans-serif;color:var(--blue);margin-bottom:18px}
+.hero p.sum{max-width:54ch;margin-bottom:30px;font-size:1.1rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:0 18px 40px -22px rgba(20,86,214,.35)}
+.photo{width:112px;height:112px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 2rem Sora,sans-serif;overflow:hidden;margin-bottom:18px;border:4px solid var(--sky)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.card h3{font-size:1.2rem}.card small{display:block;margin-bottom:16px}
+.contacts{list-style:none;display:grid;gap:4px;border-top:1px solid var(--line);padding-top:14px}
+.contacts a{display:flex;gap:12px;align-items:center;padding:8px 6px;border-radius:8px;word-break:break-all}
+.contacts a:hover{background:var(--sky);color:var(--blue)}
+.ic{flex:none;width:32px;height:32px;border-radius:8px;background:var(--sky);color:var(--blue);display:grid;place-items:center}
+.ic svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.about p+p{margin-top:16px}
+.facts{display:grid;gap:0;border:1px solid var(--line);border-radius:var(--r);background:#fff;align-self:start}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:16px 20px}
+.facts div+div{border-top:1px solid var(--line)}
+.facts b{color:var(--ink);font-weight:600;text-align:right}
+
+/* projects */
+.proj{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.row{display:grid;grid-template-columns:1.1fr 1.5fr;gap:32px;padding:28px 32px;align-items:start}
+.row+.row{border-top:1px solid var(--line)}
+.row.feat{background:linear-gradient(90deg,var(--sky),#fff 60%)}
+.tag{display:inline-block;font-size:.85rem;font-weight:600;color:var(--blue);background:var(--sky);padding:3px 10px;border-radius:99px;margin-bottom:10px}
+.row h3{font-size:1.3rem;margin-bottom:4px}
+.row .sub{font-size:.98rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chips span{font-size:.88rem;font-weight:500;padding:3px 11px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink)}
+.links{display:flex;gap:18px;font-weight:600;color:var(--blue)}
+.links a:hover{text-decoration:underline;text-underline-offset:4px}
+.more{margin-top:28px}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.skill{background:#fff;border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:var(--r);padding:22px}
+.skill h3{font-size:1.05rem;margin-bottom:14px}
+.skill ul{list-style:none;display:grid;gap:7px}
+.skill li{padding-left:16px;position:relative}
+.skill li:before{content:"";position:absolute;left:0;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--blue)}
+
+/* contact */
+.contact{background:var(--ink);color:#c5d3ea}
+.contact h2{color:#fff}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.contact .contacts{border:0;padding:0;gap:10px}
+.contact .contacts a{background:#ffffff0f;border:1px solid #ffffff1f;padding:14px 16px;color:#fff}
+.contact .contacts a:hover{background:#ffffff1f;color:#fff}
+.contact .ic{background:var(--blue);color:#fff}
+.contact small{display:block;color:#9fb4d6;font-size:.85rem}
+footer{padding:26px 0;text-align:center;font-size:.93rem;border-top:1px solid var(--line)}
+
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){
+.hero .wrap,.about,.contact .wrap{grid-template-columns:1fr;gap:36px}
+.skills{grid-template-columns:1fr 1fr}.row{grid-template-columns:1fr;gap:12px;padding:24px}
+.menu{display:block}nav ul{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:8px 24px}
+nav ul.open{display:flex}nav li a{display:block;padding:12px 0}.nav>.btn{display:none}
+section{padding:64px 0}}
+@media(max-width:520px){.skills{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap nav">
+  <a class="brand" href="#top" aria-label="Inderjeet Singh, home"><span class="mark">IS</span>Inderjeet Singh</a>
+  <nav aria-label="Main"><ul id="links">
+    <li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+  <a class="btn pri" href="#contact">Get in touch</a>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="status"><i></i>Open to full-time roles</span>
+    <h1>Inderjeet Singh</h1>
+    <p class="role">Full-Stack &amp; Backend Software Engineer</p>
+    <p class="sum">I build secure APIs, cloud deployments and AI-powered tools, then give them clean web interfaces. My work spans payments, document search, desktop automation and real-time dashboards.</p>
+    <div class="cta"><a class="btn pri" href="#projects">View projects</a><a class="btn sec" id="gh1" href="#">GitHub profile</a></div>
+  </div>
+  <aside class="card" aria-label="Contact details">
+    <div class="photo" id="photo">IS</div>
+    <h3>Inderjeet Singh</h3><small>India · Available for remote and on-site</small>
+    <ul class="contacts" id="cardContacts"></ul>
+  </aside>
+</div></section>
+
+<section id="about" class="rv"><div class="wrap about">
+  <div>
+    <h2>About me</h2>
+    <p>I enjoy the parts of software that users never see: well-designed APIs, reliable databases and deployments that keep working. I like to take a product from the first commit to a live server.</p>
+    <p>I have shipped a full-stack commerce platform with Razorpay payments on AWS, a private document assistant using retrieval-augmented generation, and a Rust-powered desktop app. I am currently exploring embedded systems and hardware integrations.</p>
+  </div>
+  <div class="facts">
+    <div><span>Primary focus</span><b>Backend and cloud</b></div>
+    <div><span>Also work with</span><b>React, AI systems</b></div>
+    <div><span>Deployment</span><b>AWS, Docker, Nginx</b></div>
+    <div><span>Approach</span><b>Build, ship, improve</b></div>
+  </div>
+</div></section>
+
+<section id="projects" class="alt rv"><div class="wrap">
+  <h2>Selected projects</h2>
+  <p class="lead">Real products with source code you can read. Each links to its repository, and live sites are linked where available.</p>
+  <div class="proj" id="projList"></div>
+  <p class="more"><a class="btn sec" id="gh2" href="#">See all repositories on GitHub</a></p>
+</div></section>
+
+<section id="skills" class="rv"><div class="wrap">
+  <h2>Skills</h2>
+  <p class="lead">The tools I use day to day, grouped by the job they do.</p>
+  <div class="skills" id="skillList"></div>
+</div></section>
+
+<section id="contact" class="contact rv"><div class="wrap">
+  <div>
+    <h2>Let's work together</h2>
+    <p>I am looking for software engineering roles where I can own features end to end. Send me a message and I will reply promptly.</p>
+  </div>
+  <ul class="contacts" id="bigContacts"></ul>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Inderjeet Singh. All rights reserved.</div></footer>
+
+<script>
+/* ===== EDIT THESE ===== */
+const ME = {
+  github:   "https://github.com/imInderjeetGil",
+  email:    "myselfinderjeetgill@gmail.com",
+  phone:    "+91 9811398700",   // e.g. "+91 98765 43210"
+  linkedin: "https://www.linkedin.com/in/iminderjeet/",   // e.g. "https://www.linkedin.com/in/your-id"
+  photo:    "Inderjeet Singh.png"    // e.g. "photo.jpg" (upload the image next to index.html)
+};
+/* ====================== */
+const G = ME.github + "/";
+const projects = [
+ {t:"WearIt",tag:"Full stack · Live",sub:"Fashion commerce platform",d:"End-to-end store with JWT authentication, product discovery, cart and order flows, Razorpay payments, AI features and AWS deployment.",s:["React","FastAPI","PostgreSQL","AWS","Docker"],r:"WearIt",l:"https://wearit.inderforge.app",f:1},
+ {t:"MyRag AI",tag:"AI · Live",sub:"Chat with your documents",d:"Private document assistant using retrieval-augmented generation, ChromaDB vector search, locally hosted Ollama models and streaming answers.",s:["FastAPI","Ollama","ChromaDB","React","MongoDB"],r:"MyRag-AI",l:"https://rag.inderforge.app",f:1},
+ {t:"FileForge",tag:"Desktop · Open source",sub:"Windows file organizer",d:"Native app with event-driven folder monitoring, custom sorting rules, quick undo and a Rust-powered filesystem engine.",s:["Tauri 2","Rust","React","Tailwind"],r:"FileForge-Ultimate-File-Sorter"},
+ {t:"MediVault",tag:"AI · Prototype",sub:"ICU risk monitoring dashboard",d:"Hackathon prototype combining live vital signs, WebSocket updates and XGBoost risk classification. Not a medical device.",s:["React","FastAPI","XGBoost","Directus"],r:"MediVault---ICU-Patient-Deterioration-Prediction-System"},
+ {t:"Link Shortener",tag:"Backend",sub:"URL shortening API",d:"Backend-focused project covering API design, redirects and caching patterns.",s:["Python","FastAPI","Redis"],r:"link_shortner"},
+ {t:"Kanban Board",tag:"Frontend",sub:"Task management interface",d:"Board-based task manager exploring productivity workflows and intuitive interactions.",s:["JavaScript","Web UI"],r:"KanbanBoard-task-manager-"}
+];
+const skills = {
+ "Backend":["Python","FastAPI","Django","REST APIs","JWT and OAuth","SQLAlchemy"],
+ "Cloud and DevOps":["AWS EC2","Docker","Nginx","GitHub Actions","Linux","CI/CD"],
+ "Data and AI":["PostgreSQL","Redis","MongoDB","ChromaDB","Ollama","RAG pipelines"],
+ "Frontend":["React","Next.js","JavaScript","Tailwind CSS","Responsive UI","Vite"]
+};
+const svg = p => `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
+const I = {
+ mail: svg('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>'),
+ phone: svg('<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>'),
+ in: svg('<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5m0 2a3 3 0 0 1 6 0v3"/>'),
+ gh: svg('<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>')
+};
+const items = [
+ ME.email && ["Email", ME.email, "mailto:" + ME.email, I.mail],
+ ME.phone && ["Phone", ME.phone, "tel:" + ME.phone.replace(/[^+\d]/g,""), I.phone],
+ ME.linkedin && ["LinkedIn", "Connect on LinkedIn", ME.linkedin, I.in],
+ ME.github && ["GitHub", ME.github.replace("https://",""), ME.github, I.gh]
+].filter(Boolean);
+const li = ([k,v,h,i],big) => `<li><a href="${h}" ${h.startsWith("http")?'target="_blank" rel="noopener"':''}><span class="ic">${i}</span><span>${big?`<small>${k}</small>`:''}${v}</span></a></li>`;
+document.getElementById("cardContacts").innerHTML = items.map(x=>li(x,false)).join("");
+document.getElementById("bigContacts").innerHTML = items.map(x=>li(x,true)).join("");
+["gh1","gh2"].forEach(id=>{const a=document.getElementById(id);a.href=ME.github;a.target="_blank";a.rel="noopener"});
+if(ME.photo){document.getElementById("photo").innerHTML=`<img src="${ME.photo}" alt="Portrait of Inderjeet Singh">`}
+document.getElementById("projList").innerHTML = projects.map(p=>`
+ <article class="row${p.f?' feat':''}">
+  <div><span class="tag">${p.tag}</span><h3>${p.t}</h3><p class="sub">${p.sub}</p></div>
+  <div><p>${p.d}</p><div class="chips">${p.s.map(x=>`<span>${x}</span>`).join("")}</div>
+  <div class="links"><a href="${G+p.r}" target="_blank" rel="noopener">Source code</a>${p.l?`<a href="${p.l}" target="_blank" rel="noopener">Live site</a>`:''}</div></div>
+ </article>`).join("");
+document.getElementById("skillList").innerHTML = Object.entries(skills).map(([k,v])=>`<div class="skill"><h3>${k}</h3><ul>${v.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
+document.getElementById("yr").textContent = new Date().getFullYear();
+const m=document.getElementById("menu"),ul=document.getElementById("links");
+m.onclick=()=>{const o=ul.classList.toggle("open");m.setAttribute("aria-expanded",o)};
+ul.onclick=e=>{if(e.target.tagName==="A"){ul.classList.remove("open");m.setAttribute("aria-expanded",false)}};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
