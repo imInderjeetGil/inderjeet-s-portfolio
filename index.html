@@ -187,6 +187,15 @@ const ME = {
 /* ====================== */
 const G = ME.github + "/";
 const projects = [
+  {
+  t: "Hornet3D",
+  tag: "Client Project · Live",
+  sub: "3D printing e-commerce platform",
+  d: "Designed, developed and deployed a commercial e-commerce platform for a 3D printing business, featuring material-based product variants, Razorpay payments, order tracking, bulk product management and print fulfillment workflows.",
+  s: ["Next.js", "FastAPI", "PostgreSQL", "Redis", "Docker", "Razorpay", "AWS"],
+  l: "https://hornet3d.com",
+  f: 1
+},
  {t:"WearIt",tag:"Full stack · Live",sub:"Fashion commerce platform",d:"End-to-end store with JWT authentication, product discovery, cart and order flows, Razorpay payments, AI features and AWS deployment.",s:["React","FastAPI","PostgreSQL","AWS","Docker"],r:"WearIt",l:"https://wearit.inderforge.app",f:1},
  {t:"MyRag AI",tag:"AI · Live",sub:"Chat with your documents",d:"Private document assistant using retrieval-augmented generation, ChromaDB vector search, locally hosted Ollama models and streaming answers.",s:["FastAPI","Ollama","ChromaDB","React","MongoDB"],r:"MyRag-AI",l:"https://rag.inderforge.app",f:1},
  {t:"FileForge",tag:"Desktop · Open source",sub:"Windows file organizer",d:"Native app with event-driven folder monitoring, custom sorting rules, quick undo and a Rust-powered filesystem engine.",s:["Tauri 2","Rust","React","Tailwind"],r:"FileForge-Ultimate-File-Sorter"},
@@ -222,7 +231,7 @@ document.getElementById("projList").innerHTML = projects.map(p=>`
  <article class="row${p.f?' feat':''}">
   <div><span class="tag">${p.tag}</span><h3>${p.t}</h3><p class="sub">${p.sub}</p></div>
   <div><p>${p.d}</p><div class="chips">${p.s.map(x=>`<span>${x}</span>`).join("")}</div>
-  <div class="links"><a href="${G+p.r}" target="_blank" rel="noopener">Source code</a>${p.l?`<a href="${p.l}" target="_blank" rel="noopener">Live site</a>`:''}</div></div>
+  <div class="links">${p.r ? `<a href="${G+p.r}" target="_blank" rel="noopener">Source code</a>` : ''}${p.l?`<a href="${p.l}" target="_blank" rel="noopener">Live site</a>`:''}</div></div>
  </article>`).join("");
 document.getElementById("skillList").innerHTML = Object.entries(skills).map(([k,v])=>`<div class="skill"><h3>${k}</h3><ul>${v.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
 document.getElementById("yr").textContent = new Date().getFullYear();
